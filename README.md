@@ -1,4 +1,3 @@
-
 # 🛒 CRUDS System
 
 A lightweight **Product Management System** built with vanilla HTML, CSS, and JavaScript. Perform full **C**reate, **R**ead, **U**pdate, **D**elete, and **S**earch operations on products — all stored locally in the browser via `localStorage`.
